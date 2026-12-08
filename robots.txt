@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://resumeforge.pk/sitemap.xml
+Sitemap: https://metric-toolbox.github.io/resume-forge/sitemap.xml
